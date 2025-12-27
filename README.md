@@ -50,4 +50,5 @@ Important Notes
 Credits
 --------
 - Original notebook development and authorship: Piero Olivas
-- Adaptations and documentation: [local project]
+- Adaptations and documentation
+
